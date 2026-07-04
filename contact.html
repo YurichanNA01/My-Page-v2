@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Me — Focus's Resume</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <img class="side-sticker side-sticker--left" src="assets/love-text.png" alt="">
+  <img class="side-sticker side-sticker--right" src="assets/love-text.png" alt="">
+
+  <div class="page">
+
+    <!-- ================= NAVIGATION ================= -->
+    <nav class="site-nav">
+      <a href="index.html">Profile</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+
+    <!-- ================= PAGE HEADER ================= -->
+    <header class="hero">
+      <img class="hero__bow" src="assets/bow.png" alt="">
+      <img class="hero__heart--tl" src="assets/heart-small.png" alt="">
+      <img class="hero__heart--br" src="assets/heart-small.png" alt="">
+      <p class="eyebrow">say hello</p>
+      <h1>Contact Me</h1>
+      <p class="tagline">Got a project, a question, or just want to chat about design? Send a message below 🩷</p>
+    </header>
+
+    <!-- ================= FORM + INFO ================= -->
+    <div class="contact-grid">
+
+      <!-- ---- Contact form ---- -->
+      <section class="card form-card">
+        <img class="card__deco card__deco--capsule" src="assets/capsule.png" alt="">
+        <div class="section-title">
+          <img src="assets/bunny-head.png" alt="">
+          <h2>Send a Message</h2>
+        </div>
+
+        <form class="form-grid" action="mailto:focus@email.com" method="post" enctype="text/plain">
+          <div class="field">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="e.g. Titapron Yooyen" required>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+
+          <div class="field">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="e.g. Let's collaborate!" required>
+          </div>
+
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+          </div>
+
+          <div class="send-row">
+            <button type="submit" class="btn">Send 🩷</button>
+            <img class="arrow" src="assets/arrow.png" alt="">
+          </div>
+        </form>
+      </section>
+
+      <!-- ---- Contact info ---- -->
+      <section class="card info-card">
+        <img class="card__deco card__deco--bunny-heart" src="assets/bunny-heart.png" alt="">
+        <div class="section-title">
+          <img src="assets/bunny-head.png" alt="">
+          <h2>Contact Info</h2>
+        </div>
+
+        <ul class="info-list">
+          <li><span class="k">Email</span><span>focus@email.com</span></li>
+          <li><span class="k">GitHub</span><span>github.com/YurichanNA01</span></li>
+          <li><span class="k">Phone</span><span>(+66) xxx xxx xxxx</span></li>
+          <li><span class="k">Location</span><span>Thailand</span></li>
+        </ul>
+
+        <div class="social-row">
+          <a href="https://github.com/YurichanNA01" target="_blank" rel="noopener">GitHub</a>
+          <a href="mailto:focus@email.com">Email</a>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+      <div class="foot-card">
+        <img class="foot-bunny foot-bunny--left" src="assets/bunny-heart.png" alt="">
+        <a class="gh-link" href="https://github.com/YurichanNA01" target="_blank" rel="noopener">github.com/YurichanNA01</a>
+        <span class="copyright">&copy; 2026 Titapron "Focus" Yooyen. Made with 🩷</span>
+        <img class="foot-bunny foot-bunny--right" src="assets/bunny-cloud.png" alt="">
+      </div>
+    </footer>
+
+  </div>
+
+</body>
+</html>
